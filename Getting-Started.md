@@ -1,6 +1,6 @@
 ### Introduction
 
-This program has a master, slave device concept. configuration is replicated from master to device. A master device is a static configuration file, slave device is a remote MikroTik device.
+This program has a master, slave device concept. Configuration is replicated from master to device. A master device is a static configuration file, slave device is a remote MikroTik device.
 
 ### Rules configuration file
 
