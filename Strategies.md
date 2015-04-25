@@ -41,4 +41,4 @@ Result:
 name="test_queue" target="1.1.1.1" max-limit=10M/10M
 ```
 
-Specifying an empty list in rules results in removing everything in a given path.
+Specifying an empty rules list results in removing everything in a given path.
