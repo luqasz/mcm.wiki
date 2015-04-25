@@ -1,4 +1,37 @@
 ### Introduction
 
-This program has a master, slave device concept. A master device is a static configuration file, slave device is a remote MikroTik device.
+This program has a master, slave device concept. configuration is replicated from master to device. A master device is a static configuration file, slave device is a remote MikroTik device.
 
+### Rules configuration file
+
+In this file, you specify what will be replicated. It is a json file.
+
+```
+{
+	"paths":[
+		{
+			"path":"/ip/address",
+			"strategy":"ensure",
+			"rules":[
+				{"interface":"ether1", "disabled":false, "address":"10.0.0.1/24"},
+				{"interface":"ether1", "disabled":false, "address":"10.0.2.1/24"}
+				]
+		},
+		{
+			"path":"/queue/simple",
+			"strategy":"exact",
+			"rules":[
+				{"name":"test_client", "max-limit":"50000000/50000000"}
+				]
+		},
+		{
+			"path":"/system/ntp/client",
+			"strategy":"exact",
+			"rules":[
+				{"primary-ntp":"213.222.193.35", "secondary-ntp":"193.0.71.133", "enabled":true}
+				]
+		}
+	]
+}
+```
+Each path is represented similar to a directory structure in unix. In every path object you must specify a `strategy`.
