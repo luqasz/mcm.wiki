@@ -4,7 +4,7 @@ This program has a master, slave device concept. configuration is replicated fro
 
 ### Rules configuration file
 
-In this file, you specify what will be replicated. It is a json file.
+In this file (json), you specify what will be replicated.
 
 ```
 {
@@ -34,4 +34,4 @@ In this file, you specify what will be replicated. It is a json file.
 	]
 }
 ```
-Each path is represented similar to a directory structure in unix. In every path object you must specify a `strategy`.
+Each path is represented in a form similar to a directory structure in unix. In every path object you must specify a [strategy](https://github.com/luqasz/mcm/wiki/Strategies).
