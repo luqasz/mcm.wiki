@@ -9,7 +9,7 @@ Rule in file:
 name="test_queue" target="1.1.1.1" max-limit=10M/10M
 ```
 
-Rules on device:
+Rule on device:
 ```
 name="already_present" target="2.2.2.2" max-limit=10M/10M
 ```
