@@ -4,7 +4,7 @@ This program has a master, slave device concept. Configuration is replicated fro
 
 ### Rules configuration file
 
-In this file (json), you specify what will be replicated.
+In this file (json UTF-8 encoded), you specify what will be replicated.
 
 ```
 {
