@@ -35,3 +35,14 @@ In this file (json UTF-8 encoded), you specify what will be replicated.
 }
 ```
 Each path is represented in a form similar to a directory structure in unix. In every path object you must specify a [strategy](https://github.com/luqasz/mcm/wiki/Strategies). MikroTik sometimes represents some values in a different way than that read from console or winbox. For example in `/queue/simple` specifying `max-limit=50M/50M` via console results in `max-limit=50000000/50000000` visable via API. Running program in verbose mode will print out helpful debugging information.
+
+## Removing all rules
+
+If you want to remove everything in a specific path use:
+```
+{
+    "path":"/queue/simple",
+    "strategy":"exact",
+    "rules":[]
+}
+```
